@@ -60,7 +60,7 @@ Desde reclutamiento hasta colocación. Dashboards para 30+ clientes, con  un pro
 
 ## Ahora
 
-- 🏃‍♀️ **Fitness & transformación**: Fat loss + leg/glute strength, entrenando 12km. 
+- 🏃‍♀️ **Transformación Mental & Física**: Iniciando en el mundo del gym. Exploración de hasta dónde es capaz mi cuerpo de transformarse para bien — no solo físicamente, también en mentalidad y resiliencia.
 - 🗳️ **Liderazgo comunitario**: Candidata a  Mesa Directiva ATNAJU CDMX 2026–2027
 - 📚 **Especialización clínica**: UNAM
 - 🧠 **Aprendiendo**: AI, mapas, nuevos stacks para mayor eficiencia
